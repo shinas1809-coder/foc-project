@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgb(43, 44, 43);
+}
+.bgimg {
+  background-image: url(https://thousandislandslife.com/content/images/size/w1000/2024/05/Mental-Health---the-Outdoors_Image7.jpg);
+  width: 200px;
+  height: 200px;
+  position: fixed;
+  right: 0;
+  top: 120px;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  font-size: 30px;
+  color: white;
+  text-shadow: 1px 1px 10px black;
+}
+.text2 {
+  width: 85%;
+  color: rgb(255, 255, 255);
+  text-align: justify;
+}
+.text1 {
+  color: rgb(255, 255, 255);
+  text-align: justify;
+}
